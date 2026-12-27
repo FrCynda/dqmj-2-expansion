@@ -1,0 +1,110 @@
+{
+  "wave": 1,
+  "source_game": "DQM2 3DS (English patched)",
+  "stat_scale": {
+    "hp": 1.785,
+    "mp": 1.174,
+    "other": 1.111
+  },
+  "skill_name_aliases": {
+    "Frizz ? Whoosh II": 6
+  },
+  "trait_aliases": {
+    "Tension Relief Body": 14,
+    "Crafty Sealer": 104,
+    "Crafty Debuffer": 112,
+    "Craffy Donker": 117,
+    "Spell Satisfaction": 25,
+    "Suicidal Satisfaction": 23
+  },
+  "monsters": [
+    {
+      "slot": 30,
+      "source_id": 516,
+      "name": "Swordgon",
+      "donor_id": 58,
+      "model": 106
+    },
+    {
+      "slot": 39,
+      "source_id": 517,
+      "name": "Coatol",
+      "donor_id": 65,
+      "model": 113
+    },
+    {
+      "slot": 52,
+      "source_id": 518,
+      "name": "Wyrtle",
+      "donor_id": 50,
+      "model": 98
+    },
+    {
+      "slot": 67,
+      "source_id": 591,
+      "name": "Slime Ship",
+      "donor_id": 15,
+      "model": 94
+    },
+    {
+      "slot": 84,
+      "source_id": 616,
+      "name": "King Hydra",
+      "donor_id": 66,
+      "model": 107
+    },
+    {
+      "slot": 158,
+      "source_id": 636,
+      "name": "Great Muddy Hand",
+      "donor_id": 205,
+      "model": 238
+    },
+    {
+      "slot": 161,
+      "source_id": 677,
+      "name": "Baramos Zombie",
+      "donor_id": 316,
+      "model": 263
+    },
+    {
+      "slot": 177,
+      "source_id": 693,
+      "name": "Mortamor Right Hand",
+      "donor_id": 267,
+      "model": 232,
+      "hi_byte": 64,
+      "creation_level": 4
+    },
+    {
+      "slot": 324,
+      "source_id": 694,
+      "name": "Mortamor Left Hand",
+      "donor_id": 267,
+      "model": 232,
+      "hi_byte": 64,
+      "creation_level": 4
+    },
+    {
+      "slot": 326,
+      "source_id": 697,
+      "name": "Ramia",
+      "donor_id": 172,
+      "model": 219
+    }
+  ],
+  "recipes_kind": [
+    {"result": 30, "parents": [58, 1]},
+    {"result": 39, "parents": [65, 79]},
+    {"result": 52, "parents": [50, 75]},
+    {"result": 67, "parents": [36, 15]},
+    {"result": 84, "parents": [388, 83]},
+    {"result": 161, "parents": [374, 316]},
+    {"result": 177, "parents": [267, 66]},
+    {"result": 324, "parents": [267, 266]},
+    {"result": 326, "parents": [440, 441]}
+  ],
+  "recipes_4g": [
+    {"result": 158, "parents": [292, 292, 292, 292]}
+  ]
+}

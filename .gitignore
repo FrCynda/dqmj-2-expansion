@@ -1,0 +1,16 @@
+# ROMs, saves and build products never belong in git
+roms/*
+!roms/.gitkeep
+work/
+out/
+research/
+*.nds
+*.sav
+*.dsv
+__pycache__/
+*.cia 
+*.zip 
+Pro_Tools/ctrtool/ctrtool.exe 
+*.cia 
+*.zip 
+*.nds 
